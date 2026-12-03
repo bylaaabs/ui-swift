@@ -225,7 +225,7 @@ public struct BrandStatusRow: View {
     public var body: some View {
         HStack(alignment: .firstTextBaseline, spacing: BrandSpacing.s12) {
             Image(systemName: symbol)
-                .font(.brandCallout)
+                .font(.system(size: 15, weight: .regular))
                 .foregroundStyle(BrandColors.onSecondary)
                 .frame(width: 22)
             VStack(alignment: .leading, spacing: BrandSpacing.s2) {
@@ -252,7 +252,7 @@ public struct BrandStatusRow: View {
 
 // MARK: - notices
 
-/// a notice in a screen: an icon in its tint, a title, a line, and an optional quiet action. A
+/// a notice in a screen: an icon in its tint, a title, a line, and an optional quiet action. a
 /// screen keeps its one cyan for its main action, so a notice never brings a second one.
 public struct BrandNotice: View {
     let systemImage: String
@@ -275,7 +275,7 @@ public struct BrandNotice: View {
     public var body: some View {
         HStack(alignment: .center, spacing: BrandSpacing.s12) {
             Image(systemName: systemImage)
-                .font(.brandCallout)
+                .font(.system(size: 15, weight: .medium))
                 .foregroundStyle(tint)
                 .frame(width: 20)
             VStack(alignment: .leading, spacing: BrandSpacing.s2) {
