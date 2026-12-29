@@ -14,6 +14,9 @@ let package = Package(
         .library(name: "LaaabsKit", targets: ["LaaabsKit"]),
         // the shortcut recorder, apart: only the apps that record shortcuts pull KeyboardShortcuts
         .library(name: "LaaabsShortcuts", targets: ["LaaabsShortcuts"]),
+        // laaabs remote, apart: one app driving another by url (a proposal, docs/laaabs-remote.md).
+        // foundation and security only, so paaad and the apps take it without the ui
+        .library(name: "LaaabsRemote", targets: ["LaaabsRemote"]),
     ],
     dependencies: [
         // the version caaapture pins; an app that uses it pins the same
@@ -34,6 +37,8 @@ let package = Package(
         ),
         // every component on one screen, to compare against the apps and the pencil canvas
         .executableTarget(name: "Gallery", dependencies: ["LaaabsKit", "LaaabsShortcuts"], path: "Gallery"),
+        .target(name: "LaaabsRemote", path: "Sources/LaaabsRemote"),
+        .testTarget(name: "LaaabsRemoteTests", dependencies: ["LaaabsRemote"], path: "Tests/LaaabsRemoteTests"),
         .testTarget(name: "LaaabsKitTests", dependencies: ["LaaabsKit"], path: "Tests/LaaabsKitTests"),
         // the subscription layer is tested against storekit's local store, which only answers inside
         // an app: Tests/StoreHost is that app (xcodegen), not a target of the package
