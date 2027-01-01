@@ -22,6 +22,7 @@ the design kit for every laaabs. app on macOS and iOS, the swift twin of `ui-web
 - `LaaabsWordmarks` is `brand/generated/swift`, compiled as it is: the marks come from brand's vectors and are never retyped or re-exported as images here.
 - `LaaabsTokens` is `brand/generated/tokens/swift`, compiled as it is: the solid colours and font families come from brand's `tokens/tokens.json`, the one source for every kit. `BrandColors` is built from `BrandTokens`; a hex value is never typed here. a new colour goes into brand first.
 - `LaaabsKit` is everything an app uses: `Wordmark`, and next the tokens and the components.
+- `LaaabsRemote` (a proposal, not adopted yet) is laaabs remote: `<app>://<verb>[/<object>]` urls, a router with harmless and sensitive verbs, and the signature check of the apple event a studio app sends. foundation and security only, no ui. see `docs/laaabs-remote.md`.
 - `Gallery` puts every piece on one screen: `swift run Gallery`, or `swift run Gallery --png out.png` to compare without a window.
 
 ## conventions
