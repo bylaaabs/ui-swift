@@ -4,7 +4,7 @@ guidance for any agent, or human, working in this repository. the studio-wide ru
 
 ## laaabs.
 
-three people in madrid. three sides: tools by laaabs. (open source, free), apps by laaabs. (a subscription, not open source), software by laaabs. (custom work). products are lowercase and never typed in an interface: they are drawn from brand.
+who we are is in the handbook (bylaaabs/handbook `studio/team.md`). three sides: tools by laaabs. (open source, free), apps by laaabs. (a subscription, not open source), software by laaabs. (custom work). products are lowercase and never typed in an interface: they are drawn from brand.
 
 ## rules of the house
 
